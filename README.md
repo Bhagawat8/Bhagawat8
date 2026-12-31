@@ -5,9 +5,17 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer-portfolio-bdyn.onrender.com/)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://developer-portfolio-bdyn.onrender.com/api/resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhagawat-karhale-b86084270/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=111111)](https://leetcode.com/u/Bhagwat2004/)
 [![Email](https://img.shields.io/badge/Email-bhagawatkarhale14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhagawatkarhale14@gmail.com)
-[![Live Demo](https://img.shields.io/badge/Live_App-SeatRush-0F766E?style=for-the-badge&logo=render&logoColor=white)](https://seatrush-69qi.onrender.com/)
+
+<br />
+
+[![Live App: SeatRush](https://img.shields.io/badge/Live_App-SeatRush-0F766E?style=flat-square&logo=render&logoColor=white)](https://seatrush-69qi.onrender.com/)
+[![Live App: WeatherRoute](https://img.shields.io/badge/Live_App-WeatherRoute_Dispatch-06B6D4?style=flat-square&logo=render&logoColor=white)](https://weather-routing-web.onrender.com)
+
+<sub>**3 Internships** &nbsp;·&nbsp; **7 CI-Verified Systems** &nbsp;·&nbsp; **3 Live Full-Stack Apps** &nbsp;·&nbsp; **Python, Java 21, TypeScript &amp; React**</sub>
 
 </div>
 
@@ -35,18 +43,31 @@ Across internships at **Baker Hughes**, **123 of AI**, and **Prodigal AI**, I've
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured 2026 Projects
+
+| Project | Stack | CI | What It Does |
+| :--- | :--- | :---: | :--- |
+| [**SeatRush**](https://github.com/Bhagawat8/SeatRush) · [**Live**](https://seatrush-69qi.onrender.com/) | Java 21 · Spring Boot · React 19 · PostgreSQL · Docker | ![CI](https://github.com/Bhagawat8/SeatRush/actions/workflows/verify.yml/badge.svg) | Full-stack live event ticketing platform with **atomic row-locked seat holds**, zero-cron expiry, live SSE availability, single-use QR tickets, on-device MiniLM AI, and 14 Playwright E2E tests. |
+| [**WeatherRoute Dispatch**](https://github.com/Bhagawat8/weather-aware-truck-routing) · [**Live**](https://weather-routing-web.onrender.com) | Django · React/TS · MapLibre · Valhalla/OSRM · Docker | ![CI](https://github.com/Bhagawat8/weather-aware-truck-routing/actions/workflows/ci.yml/badge.svg) | Weather-aware truck routing platform comparing 3 corridors with ETA-aligned **Open-Meteo** forecasts, cargo-weight wind escalation, **48h WebGL heatmap**, Ruff, 46 pytest, and Playwright E2E tests. |
+| [**Fuel Route Optimizer**](https://github.com/Bhagawat8/django-fuel-route-optimizer) | Django 6.1 · DRF · NumPy · OpenAPI · Leaflet · Docker | ![CI](https://github.com/Bhagawat8/django-fuel-route-optimizer/actions/workflows/ci.yml/badge.svg) | Cost-minimized US fuel-stop planner (500-mi range, 10 MPG) over 6,738 pre-geocoded stations: **1 OSRM call cold (<3 ms cached)**, lookahead DP refueling, Leaflet map, and 24 pytest cases. |
+| [**Freight Rate Prediction**](https://github.com/Bhagawat8/Freight-Rate-Prediction-Challenge) | Python · LightGBM · Ridge · Dual CV | ![CI](https://github.com/Bhagawat8/Freight-Rate-Prediction-Challenge/actions/workflows/ci.yml/badge.svg) | Leak-free truckload rate forecasting catching negative `weight` flips & adversarial `quote_signal` trap (**MAE $37.97–$42.75** on spatial/temporal holdouts), reusable `src/` module & validator CI. |
+| [**ATLAS — AI Document Intelligence**](https://github.com/Bhagawat8/AI-Document-Intelligence-Platform) | FastAPI · React/TS · PostgreSQL · Redis · Arq · Pinecone | — | Multi-tenant Document AI SaaS with page-level vector RAG, **clickable citations jumping inside an embedded PDF viewer**, OpenRouter streaming fallbacks, and BYOK wallet billing. |
+| [**Apex — Autonomous Support Agent**](https://github.com/Bhagawat8/Autonomous-Multi-Channel-Customer-Ticket-Resolution-System) | LangGraph · FastAPI · React · BM25 · Docker | ![CI](https://github.com/Bhagawat8/Autonomous-Multi-Channel-Customer-Ticket-Resolution-System/actions/workflows/ci.yml/badge.svg) | Fault-tolerant multi-channel ticket resolution agent featuring async execution, **3-layer recovery**, simulated 14% API chaos testing, hard refund guardrails, and structured audit logs. |
+| [**Edge Conveyor Speed Monitor**](https://github.com/Bhagawat8/cctv-conveyor-speed-counter) | OpenCV · FastAPI · ONNX Runtime · Docker | ![CI](https://github.com/Bhagawat8/cctv-conveyor-speed-counter/actions/workflows/ci.yml/badge.svg) | CPU-first factory CCTV analytics measuring belt speed, per-item Kalman velocity, and directional counts via 4-point homography (**10/10 count accuracy, ~24 FPS CPU**, CI-verified). |
+| [**Detector-Free Object Finder**](https://github.com/Bhagawat8/detector-free-object-finder) | OpenCV · NumPy · SciPy · FastAPI · Docker | ![CI](https://github.com/Bhagawat8/detector-free-object-finder/actions/workflows/ci.yml/badge.svg) | Zero-training, **detector-free object finder** (zero neural networks) supporting 1-shot reference matching & unsupervised K-Means discovery across 13 automated test scenarios. |
+
+<details>
+<summary><b>More Projects (2025)</b></summary>
+
+<br />
 
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
-| [**SeatRush**](https://github.com/Bhagawat8/SeatRush) · [**Live Demo**](https://seatrush-69qi.onrender.com/) | Java 21 · Spring Boot · React 19 · TypeScript · PostgreSQL · Docker | Full-stack live event ticketing platform with **atomic row-locked seat holds**, zero-cron expiry, live SSE availability, single-use QR tickets, camera gate scanner, and 14 Playwright E2E tests. |
-| [**ATLAS — AI Document Intelligence**](https://github.com/Bhagawat8/AI-Document-Intelligence-Platform) | FastAPI · React/TS · PostgreSQL · Redis · Arq · Pinecone | Multi-tenant Document AI SaaS with page-level vector RAG, **clickable citations that jump inside an embedded PDF viewer**, OpenRouter streaming with fallbacks, and BYOK wallet billing. |
-| [**Apex — Autonomous Support Agent**](https://github.com/Bhagawat8/Autonomous-Multi-Channel-Customer-Ticket-Resolution-System) | LangGraph · FastAPI · React · BM25 · Docker | Fault-tolerant multi-channel ticket resolution agent featuring async execution, **3-layer recovery**, simulated 14% API chaos testing, hard refund guardrails, and structured audit logs. |
-| [**Guardex Edge — Conveyor Monitor**](https://github.com/Bhagawat8/cctv-conveyor-speed-counter) | OpenCV · FastAPI · ONNX Runtime · Docker | CPU-first factory CCTV analytics measuring belt speed, per-item Kalman velocity, and directional counts via 4-point homography (**10/10 count accuracy, ~24 FPS CPU**, CI-verified). |
-| [**Guardex Edge — Object Finder**](https://github.com/Bhagawat8/detector-free-object-finder) | OpenCV · NumPy · SciPy · FastAPI | Zero-training, **detector-free SKU finder** (zero neural networks) supporting 1-shot reference matching & unsupervised K-Means discovery across 13 automated test scenarios. |
 | [**MyScheme Government QnA (RAG)**](https://github.com/Bhagawat8/Government-Scheme-QnA-using-RAG-on-MyScheme-Portal) | LangChain · `bge-m3` · ChromaDB · Falcon3 · Streamlit | End-to-end RAG assistant indexing Indian government schemes with persistent multilingual embeddings and source-backed answers. |
 | [**Image-Based Quantity Extractor**](https://github.com/Bhagawat8/Image-Based-Quantity-Extraction-System) | Florence-2 · T5-base · PyTorch · Hugging Face | Vision-language pipeline extracting standardized product weights, volumes, and dimensions from images (**0.75 F1** on fine-tuned T5-base). |
 | [**Qwen3-0.6B Fine-Tuned (EN → MR)**](https://github.com/Bhagawat8/Qwen3-0.6B-Finetuned) | PyTorch · PEFT/LoRA · Transformers · WandB | Compares **LoRA**, custom PyTorch training loop, and HF Trainer API on 10K English–Marathi translation pairs evaluated with SacreBLEU. |
+
+</details>
 
 ---
 
