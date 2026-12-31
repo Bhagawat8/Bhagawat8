@@ -15,7 +15,7 @@
 [![Live App: SeatRush](https://img.shields.io/badge/Live_App-SeatRush-0F766E?style=flat-square&logo=render&logoColor=white)](https://seatrush-69qi.onrender.com/)
 [![Live App: WeatherRoute](https://img.shields.io/badge/Live_App-WeatherRoute_Dispatch-06B6D4?style=flat-square&logo=render&logoColor=white)](https://weather-routing-web.onrender.com)
 
-<sub>**3 Internships** &nbsp;·&nbsp; **5 CI-Passing Repos** &nbsp;·&nbsp; **3 Live Full-Stack Apps** &nbsp;·&nbsp; **Python, Java 21, TypeScript &amp; React**</sub>
+<sub>**3 Internships** &nbsp;·&nbsp; **7 CI-Passing Repos** &nbsp;·&nbsp; **3 Live Full-Stack Apps** &nbsp;·&nbsp; **Python, Java 21, TypeScript &amp; React**</sub>
 
 </div>
 
@@ -45,6 +45,8 @@ Across internships at **Baker Hughes**, **123 of AI**, and **Prodigal AI**, I've
 
 ## 🚀 Featured 2026 Projects
 
+<sub>**Start here:** [**SeatRush**](https://github.com/Bhagawat8/SeatRush) for full-stack concurrency · [**Fuel Route Optimizer**](https://github.com/Bhagawat8/django-fuel-route-optimizer) for backend algorithms · [**Edge Conveyor Speed Monitor**](https://github.com/Bhagawat8/cctv-conveyor-speed-counter) for edge CV · [**Freight Rate Prediction**](https://github.com/Bhagawat8/Freight-Rate-Prediction-Challenge) for applied ML.</sub>
+
 | Project | Stack | CI | What It Does |
 | :--- | :--- | :---: | :--- |
 | [**SeatRush**](https://github.com/Bhagawat8/SeatRush) · [**Live**](https://seatrush-69qi.onrender.com/) | Java 21 · Spring Boot · React 19 · PostgreSQL · Docker | ![CI](https://img.shields.io/github/actions/workflow/status/Bhagawat8/SeatRush/verify.yml?branch=main&style=flat-square&label=CI) | Full-stack live event ticketing platform with **atomic row-locked seat holds**, zero-cron expiry, live SSE availability, single-use QR tickets, on-device MiniLM AI, and 14 Playwright E2E tests. |
@@ -53,8 +55,8 @@ Across internships at **Baker Hughes**, **123 of AI**, and **Prodigal AI**, I've
 | [**Freight Rate Prediction**](https://github.com/Bhagawat8/Freight-Rate-Prediction-Challenge) | Python · LightGBM · Ridge · Dual CV | ![CI](https://img.shields.io/github/actions/workflow/status/Bhagawat8/Freight-Rate-Prediction-Challenge/ci.yml?branch=main&style=flat-square&label=CI) | Leak-free truckload rate forecasting catching negative `weight` flips & adversarial `quote_signal` trap (**MAE $37.97–$42.75** on spatial/temporal holdouts), reusable `src/` module & validator CI. |
 | [**ATLAS — AI Document Intelligence**](https://github.com/Bhagawat8/AI-Document-Intelligence-Platform) | FastAPI · React/TS · PostgreSQL · Redis · Arq · Pinecone | — | Multi-tenant Document AI SaaS with page-level vector RAG, **clickable citations jumping inside an embedded PDF viewer**, OpenRouter streaming fallbacks, and BYOK wallet billing. |
 | [**Apex — Autonomous Support Agent**](https://github.com/Bhagawat8/Autonomous-Multi-Channel-Customer-Ticket-Resolution-System) | LangGraph · FastAPI · React · BM25 · Docker | — | Fault-tolerant multi-channel ticket resolution agent featuring async execution, **3-layer recovery**, simulated 14% API chaos testing, hard refund guardrails, and structured audit logs. |
-| [**Edge Conveyor Speed Monitor**](https://github.com/Bhagawat8/cctv-conveyor-speed-counter) | OpenCV · FastAPI · ONNX Runtime · Docker | — | CPU-first factory CCTV analytics measuring belt speed, per-item Kalman velocity, and directional counts via 4-point homography (**10/10 count accuracy, ~24 FPS CPU**). |
-| [**Detector-Free Object Finder**](https://github.com/Bhagawat8/detector-free-object-finder) | OpenCV · NumPy · SciPy · FastAPI · Docker | — | Zero-training, **detector-free object finder** (zero neural networks) supporting 1-shot reference matching & unsupervised K-Means discovery across 13 automated test scenarios. |
+| [**Edge Conveyor Speed Monitor**](https://github.com/Bhagawat8/cctv-conveyor-speed-counter) | OpenCV · FastAPI · ONNX Runtime · Docker | ![CI](https://img.shields.io/github/actions/workflow/status/Bhagawat8/cctv-conveyor-speed-counter/ci.yml?branch=main&style=flat-square&label=CI) | CPU-first factory CCTV analytics measuring belt speed, per-item Kalman velocity, and directional counts via 4-point homography (**10/10 count accuracy, ~24 FPS CPU**, CI-verified). |
+| [**Detector-Free Object Finder**](https://github.com/Bhagawat8/detector-free-object-finder) | OpenCV · NumPy · SciPy · FastAPI · Docker | ![CI](https://img.shields.io/github/actions/workflow/status/Bhagawat8/detector-free-object-finder/ci.yml?branch=main&style=flat-square&label=CI) | Zero-training, **detector-free object finder** (zero neural networks) supporting 1-shot reference matching & unsupervised K-Means discovery across 13 automated test scenarios. |
 
 <details>
 <summary><b>More Projects (2025)</b></summary>
